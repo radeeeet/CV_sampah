@@ -1,7 +1,7 @@
 import cv2
 from ultralytics import YOLO
 
-model = YOLO("best.pt")
+model = YOLO("best (2).pt")
 url = "http://192.168.8.181:8080/video"
 cap = cv2.VideoCapture(url)
 
